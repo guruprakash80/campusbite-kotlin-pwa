@@ -1,0 +1,10 @@
+# Build & temporary files
+.gradle/
+build/
+.kotlin/
+local.properties
+
+# IDE files
+.idea/
+*.iml
+.DS_Store

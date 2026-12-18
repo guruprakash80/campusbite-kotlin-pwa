@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#153d2d"><meta name="description" content="CampusBite campus canteen ordering PWA">
+  <title>CampusBite | Kotlin PWA</title>
+  <link rel="manifest" href="./manifest.json"><link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="#"><span class="brand-mark">CB</span>campus<span class="accent">bite</span></a><div class="top-actions"><span id="connection">Online</span><button class="cart-button" id="cartOpen">Cart <b id="cartCount">0</b></button></div></header>
+<main>
+<section class="hero"><div><span class="eyebrow">YOUR CAMPUS. YOUR CRAVINGS.</span><h1>Good food.<br><em>Zero queue.</em></h1><p>Order your canteen favourites before the break bell rings.</p><a href="#menu">Explore the menu ↘</a></div><div class="hero-art"><div class="plate">🍛</div><span>FRESHLY PREPARED</span></div></section>
+<section class="menu-section" id="menu"><div class="section-heading"><div><span class="eyebrow">THE DAILY LINEUP</span><h2>Find your <em>favourite.</em></h2></div><input id="searchInput" type="search" placeholder="Search the menu..." aria-label="Search menu"></div>
+<div class="filters" id="filters"><button class="filter active" data-category="All">All items</button><button class="filter" data-category="Meals">Meals</button><button class="filter" data-category="Snacks">Snacks</button><button class="filter" data-category="Drinks">Drinks</button></div><div id="menuGrid" class="menu-grid"></div></section>
+<section class="orders-section"><div class="section-heading"><h2>Recent <em>orders.</em></h2><button id="clearOrders" class="text-button">Clear history</button></div><div id="orderList"><p class="empty-state">Your placed orders will appear here.</p></div></section>
+</main>
+<footer>CampusBite · Made for campus breaks · Kotlin/JS PWA</footer>
+<div class="overlay" id="overlay"></div><aside class="cart-drawer" id="cartDrawer"><div class="drawer-head"><h2>Your cart</h2><button id="cartClose" class="close-btn">×</button></div><div id="cartItems" class="cart-items"></div><div class="cart-bottom"><div class="total-row">Subtotal <b id="subtotal">₹0</b></div><button id="checkoutBtn" class="primary-btn">Place order →</button><small>Demo checkout. No payment is collected.</small></div></aside><div id="toast" class="toast"></div>
+<script src="./campusbite.js"></script>
+</body></html>
